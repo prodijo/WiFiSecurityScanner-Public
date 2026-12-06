@@ -27,8 +27,17 @@ The application provides detailed insights into wireless network conditions, sig
 
 ## Screenshots
 
-Screenshots and application demonstrations will be added here.
+### Signal History and Channel Analysis
 
+Real-time Wi-Fi network monitoring with signal history and channel width analysis across 2.4 GHz, 5 GHz and 6 GHz frequency bands.
+
+![Signal History and Channel Analysis](images/signal-history-channel-analysis.png)
+
+### HTML Channel Width Overlap Report
+
+Detailed HTML report featuring frequency range visualization, reported channel widths, overlapping channels and detected wireless networks.
+
+![HTML Channel Width Overlap Report](images/html-channel-width-overlap-report.png)
 ## System Requirements
 
 - Windows 10 or Windows 11
