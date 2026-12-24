@@ -70,13 +70,6 @@ Download the ZIP package, extract it and run `WiFiSecurityScanner.exe`.
 - Appropriate adapter and driver support for the frequency bands being analyzed
 - Windows WLAN service enabled
 
-## System Requirements
-
-- Windows 10 or Windows 11
-- Compatible Wi-Fi adapter
-- Appropriate adapter and driver support for the frequency bands being analyzed
-- Windows WLAN service enabled
-
 Available features and frequency-band information depend on the wireless adapter, driver and Windows WLAN API capabilities.
 
 ## License
