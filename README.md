@@ -65,4 +65,9 @@ Available features and frequency-band information depend on the wireless adapter
 
 ## License
 
-This project is released under the MIT License. See the [LICENSE](LICENSE) file for details.
+## License
+
+WiFi Security Scanner is proprietary software. All rights reserved.
+
+Unauthorized copying, modification, redistribution or commercial use
+is prohibited without prior written permission from the copyright holder.
