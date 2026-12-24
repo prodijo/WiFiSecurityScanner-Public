@@ -54,6 +54,22 @@ The HTML report provides a detailed view of reported channel widths, frequency r
 
 ![HTML Channel Width Overlap Report](images/html-channel-width-overlap-report.png)
 
+## Download
+
+Download the latest version of WiFi Security Scanner from the
+[Releases](../../releases) page.
+
+The release package includes the compiled Windows application.
+
+Download the ZIP package, extract it and run `WiFiSecurityScanner.exe`.
+
+## System Requirements
+
+- Windows 10 or Windows 11
+- Compatible Wi-Fi adapter
+- Appropriate adapter and driver support for the frequency bands being analyzed
+- Windows WLAN service enabled
+
 ## System Requirements
 
 - Windows 10 or Windows 11
