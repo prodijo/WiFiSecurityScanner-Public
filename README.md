@@ -65,8 +65,6 @@ Available features and frequency-band information depend on the wireless adapter
 
 ## License
 
-## License
-
 WiFi Security Scanner is proprietary software. All rights reserved.
 
 Unauthorized copying, modification, redistribution or commercial use
