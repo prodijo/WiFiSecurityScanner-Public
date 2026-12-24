@@ -2,20 +2,30 @@
 
 ### Advanced Wi-Fi Network Analysis for Windows
 
-WiFi Security Scanner is a native Windows desktop application developed in C, designed to scan, monitor and analyze nearby wireless networks.
+WiFi Security Scanner is a native Windows desktop application developed in C. It is designed to scan, monitor and analyze nearby wireless networks through a graphical user interface.
 
-The application provides detailed insights into wireless network conditions, signal strength, channel distribution, channel widths, frequency overlap and Wi-Fi adapter capabilities.
+The application provides detailed information about wireless network conditions, signal strength, channel distribution, channel widths, frequency overlap, security configurations and Wi-Fi adapter capabilities.
+
+With separate **Standard** and **Expert** operating modes, the application provides an accessible interface for everyday use while retaining advanced analysis and configuration options.
 
 ## Features
 
-- **Real-Time Wi-Fi Scanning** – Detect and monitor nearby wireless networks.
-- **Signal Strength Monitoring** – Visualize signal levels with graphs and historical data.
-- **Multi-Band Analysis** – Analyze 2.4 GHz, 5 GHz and 6 GHz frequency bands.
-- **Channel Analysis** – Examine channel distribution, channel widths and frequency overlap.
-- **Wi-Fi 6E and Wi-Fi 7** – Identify supported wireless technologies and adapter capabilities.
-- **CSV Export** – Export network information for further analysis.
-- **HTML Reports** – Generate detailed reports of detected wireless networks.
-- **Native Windows Interface** – Designed specifically for the Windows desktop environment.
+- **Wi-Fi Network Scanning** – Scan and identify nearby wireless networks, including their SSIDs, BSSIDs, channels, signal levels and security configurations.
+- **Signal Monitoring** – Monitor wireless network conditions using configurable scan intervals and monitoring durations.
+- **Signal History** – Track signal strength over time with graphical history for individual wireless networks.
+- **Signal Graphs** – Visualize signal levels and compare networks using per-network graphs and historical measurements.
+- **Multi-Band Analysis** – Analyze 2.4 GHz, 5 GHz and 6 GHz frequency bands, depending on adapter and driver capabilities.
+- **Channel Analysis** – Examine channel distribution, reported channel widths, frequency positions and overlapping networks.
+- **Channel Width Analysis** – Visualize reported channel widths and channel overlap across supported frequency bands.
+- **Wi-Fi Security Assessment** – Review detected wireless security and encryption configurations.
+- **Wi-Fi 6E and Wi-Fi 7 Awareness** – Identify supported wireless technologies and adapter capabilities where reported by the hardware and driver.
+- **Standard and Expert Modes** – Choose between a streamlined interface and additional advanced controls.
+- **Network Filtering** – Filter detected networks by band and other available criteria.
+- **Network History Cleanup** – Configure the handling of networks that are no longer detected.
+- **CSV Export** – Export detected network information for further analysis.
+- **HTML Reports** – Generate detailed reports with channel and network analysis information.
+- **IEEE OUI Database** – Update the vendor identification database used for MAC address analysis.
+- **Native Windows Interface** – Built specifically for the Windows desktop environment.
 
 ## Technology
 
@@ -27,15 +37,20 @@ The application provides detailed insights into wireless network conditions, sig
 
 ## Screenshots
 
+### Main Application
+
+The main interface provides Wi-Fi scanning, signal monitoring, network filtering, adapter capability information and access to the analysis tools. Standard and Expert modes provide different levels of interface complexity.
+
 ### Signal History and Channel Analysis
 
-Real-time Wi-Fi network monitoring with signal history and channel width analysis across 2.4 GHz, 5 GHz and 6 GHz frequency bands.
+Visual analysis of wireless networks across the 2.4 GHz, 5 GHz and 6 GHz bands. The graphs display signal history, reported channel widths and channel overlap information.
 
-![Signal History and Channel Analysis](images/signal-history-channel-analysis.png)
+![WiFi Security Scanner Main Application](images/wifi_security_scanner_readme_sanitized.png)
+
 
 ### HTML Channel Width Overlap Report
 
-Detailed HTML report featuring frequency range visualization, reported channel widths, overlapping channels and detected wireless networks.
+The HTML report provides a detailed view of reported channel widths, frequency ranges, overlapping channels and detected wireless networks.
 
 ![HTML Channel Width Overlap Report](images/html-channel-width-overlap-report.png)
 
@@ -43,7 +58,10 @@ Detailed HTML report featuring frequency range visualization, reported channel w
 
 - Windows 10 or Windows 11
 - Compatible Wi-Fi adapter
-- Adapter and driver support for the frequency bands being analyzed
+- Appropriate adapter and driver support for the frequency bands being analyzed
+- Windows WLAN service enabled
+
+Available features and frequency-band information depend on the wireless adapter, driver and Windows WLAN API capabilities.
 
 ## License
 
