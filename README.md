@@ -54,25 +54,28 @@ The HTML report provides a detailed view of reported channel widths, frequency r
 
 ![HTML Channel Width Overlap Report](images/html-channel-width-overlap-report.png)
 
-## Download
+## Installation
 
-Download the latest version of WiFi Security Scanner from the
-[Releases](../../releases) page.
+Two download options are available:
 
-The release package includes the compiled Windows application.
+### Windows Installer (Recommended)
 
-Download the ZIP package, extract it and run `WiFiSecurityScanner.exe`.
+1. Download `WiFiSecurityScanner_Setup_5.9.9.exe` from the [Releases](../../releases) page.
+2. Run the installer.
+3. Follow the installation instructions.
+4. Launch WiFi Security Scanner from the Start Menu.
 
-### Windows Installer
+The installer is digitally signed with a Certum Code Signing certificate.
 
-A signed Windows installer is now available.
+### Portable Version
 
-- **Installer:** `WiFiSecurityScanner_Setup_5.9.9.exe`
-- Digitally signed with a Certum Code Signing certificate.
-- Includes the signed application executable and signed uninstaller.
-- Supports standard Windows installation and uninstallation.
+1. Download `WifiSecurityScanner_5.9.9.zip` from the [Releases](../../releases) page.
+2. Extract the ZIP package.
+3. Run `WifiSecurityScanner.exe`.
 
-The portable ZIP package remains available as an alternative.
+No installation is required for the portable version.
+
+WiFi Security Scanner is proprietary software. All rights reserved.
 
 ## System Requirements
 
