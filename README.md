@@ -63,6 +63,17 @@ The release package includes the compiled Windows application.
 
 Download the ZIP package, extract it and run `WiFiSecurityScanner.exe`.
 
+### Windows Installer
+
+A signed Windows installer is now available.
+
+- **Installer:** `WiFiSecurityScanner_Setup_5.9.9.exe`
+- Digitally signed with a Certum Code Signing certificate.
+- Includes the signed application executable and signed uninstaller.
+- Supports standard Windows installation and uninstallation.
+
+The portable ZIP package remains available as an alternative.
+
 ## System Requirements
 
 - Windows 10 or Windows 11
