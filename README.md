@@ -1,94 +1,97 @@
 # WiFi Security Scanner
 
-### Advanced Wi-Fi Network Analysis for Windows
+**Advanced Wi-Fi Network Analysis for Windows**
 
-WiFi Security Scanner is a native Windows desktop application developed in C. It is designed to scan, monitor and analyze nearby wireless networks through a graphical user interface.
+WiFi Security Scanner is a native Windows desktop application for scanning nearby wireless networks and examining their signal characteristics, channel usage, and security settings.
 
-The application provides detailed information about wireless network conditions, signal strength, channel distribution, channel widths, frequency overlap, security configurations and Wi-Fi adapter capabilities.
-
-With separate **Standard** and **Expert** operating modes, the application provides an accessible interface for everyday use while retaining advanced analysis and configuration options.
+The application uses the Windows Win32 API and Windows WLAN API. It provides Standard and Expert modes so that network information can be viewed at different levels of detail.
 
 ## Features
 
-- **Wi-Fi Network Scanning** – Scan and identify nearby wireless networks, including their SSIDs, BSSIDs, channels, signal levels and security configurations.
-- **Signal Monitoring** – Monitor wireless network conditions using configurable scan intervals and monitoring durations.
-- **Signal History** – Track signal strength over time with graphical history for individual wireless networks.
-- **Signal Graphs** – Visualize signal levels and compare networks using per-network graphs and historical measurements.
-- **Multi-Band Analysis** – Analyze 2.4 GHz, 5 GHz and 6 GHz frequency bands, depending on adapter and driver capabilities.
-- **Channel Analysis** – Examine channel distribution, reported channel widths, frequency positions and overlapping networks.
-- **Channel Width Analysis** – Visualize reported channel widths and channel overlap across supported frequency bands.
-- **Wi-Fi Security Assessment** – Review detected wireless security and encryption configurations.
-- **Wi-Fi 6E and Wi-Fi 7 Awareness** – Identify supported wireless technologies and adapter capabilities where reported by the hardware and driver.
-- **Standard and Expert Modes** – Choose between a streamlined interface and additional advanced controls.
-- **Network Filtering** – Filter detected networks by band and other available criteria.
-- **Network History Cleanup** – Configure the handling of networks that are no longer detected.
-- **CSV Export** – Export detected network information for further analysis.
-- **HTML Reports** – Generate detailed reports with channel and network analysis information.
-- **IEEE OUI Database** – Update the vendor identification database used for MAC address analysis.
-- **Native Windows Interface** – Built specifically for the Windows desktop environment.
+- **Wi-Fi network scanning** – discover wireless networks visible to the computer's Wi-Fi adapter.
+- **Signal monitoring** – monitor reported signal levels and observe changes over time.
+- **Signal history and graphs** – review recorded signal information and its trends.
+- **Multi-band analysis** – examine networks operating on the 2.4 GHz, 5 GHz, and 6 GHz bands when supported by the adapter, driver, and Windows.
+- **Channel analysis** – inspect channel use and channel-width information.
+- **Wi-Fi security assessment** – view available wireless security information and assessment results.
+- **Wi-Fi 6E and Wi-Fi 7 awareness** – identify relevant capabilities where the adapter information and application database provide sufficient information.
+- **Standard and Expert modes** – choose between a simplified overview and more detailed technical information.
+- **Filtering** – narrow the displayed network results.
+- **History management** – review and clear recorded history.
+- **CSV export** – export scan information for further analysis.
+- **HTML reports** – create reports containing network and channel-analysis information.
+- **IEEE OUI database update** – update the vendor lookup database used to identify manufacturers from MAC address prefixes.
+- **Native Windows interface** – a desktop interface built with the Windows Win32 API.
 
-## Technology
-
-- Programming language: C
-- Platform: Microsoft Windows
-- Development environment: Microsoft Visual Studio
-- Windows Win32 API
-- Windows WLAN API
+Actual scan results and available radio-band information depend on the Wi-Fi adapter, its driver, Windows WLAN support, and the networks within range. The application cannot display information that the adapter or operating system does not expose.
 
 ## Screenshots
 
-### Main Application
+### Main application
 
-The main interface provides Wi-Fi scanning, signal monitoring, network filtering, adapter capability information and access to the analysis tools. Standard and Expert modes provide different levels of interface complexity.
+![WiFi Security Scanner main application](images/wifi_security_scanner_readme_sanitized.png)
 
-### Signal History and Channel Analysis
+### HTML channel-width and overlap report
 
-Visual analysis of wireless networks across the 2.4 GHz, 5 GHz and 6 GHz bands. The graphs display signal history, reported channel widths and channel overlap information.
-
-![WiFi Security Scanner Main Application](images/wifi_security_scanner_readme_sanitized.png)
-
-
-### HTML Channel Width Overlap Report
-
-The HTML report provides a detailed view of reported channel widths, frequency ranges, overlapping channels and detected wireless networks.
-
-![HTML Channel Width Overlap Report](images/html-channel-width-overlap-report.png)
+![HTML channel-width and overlap report](images/html-channel-width-overlap-report.png)
 
 ## Installation
 
-Two download options are available:
+Download the version you want from the [GitHub Releases page](https://github.com/prodijo/WiFiSecurityScanner-Public/releases).
 
-### Windows Installer (Recommended)
+### Windows Installer (recommended)
 
-1. Download `WiFiSecurityScanner_Setup_5.9.9.exe` from the [Releases](../../releases) page.
+1. Download **WiFiSecurityScanner_Setup_6.0.0.exe** from the release assets.
 2. Run the installer.
-3. Follow the installation instructions.
-4. Launch WiFi Security Scanner from the Start Menu.
+3. Follow the setup instructions.
+4. Start **WiFi Security Scanner** from the Windows Start Menu.
 
 The installer is digitally signed with a Certum Code Signing certificate.
 
-### Portable Version
+[Download WiFiSecurityScanner_Setup_6.0.0.exe](https://github.com/prodijo/WiFiSecurityScanner-Public/releases/download/v6.0.0/WiFiSecurityScanner_Setup_6.0.0.exe)
 
-1. Download `WifiSecurityScanner_5.9.9.zip` from the [Releases](../../releases) page.
-2. Extract the ZIP package.
-3. Run `WifiSecurityScanner.exe`.
+### Portable version
 
-No installation is required for the portable version.
+1. Download **WifiSecurityScanner_6.0.0.zip** from the release assets.
+2. Extract the ZIP archive to a folder of your choice.
+3. Run **WifiSecurityScanner.exe**.
 
-WiFi Security Scanner is proprietary software. All rights reserved.
+The portable version does not require installation.
 
-## System Requirements
+[Download WifiSecurityScanner_6.0.0.zip](https://github.com/prodijo/WiFiSecurityScanner-Public/releases/download/v6.0.0/WifiSecurityScanner_6.0.0.zip)
 
-- Windows 10 or Windows 11
-- Compatible Wi-Fi adapter
-- Appropriate adapter and driver support for the frequency bands being analyzed
-- Windows WLAN service enabled
+## System requirements
 
-Available features and frequency-band information depend on the wireless adapter, driver and Windows WLAN API capabilities.
+- Microsoft Windows 10 or Windows 11.
+- A compatible Wi-Fi network adapter.
+- A suitable adapter driver installed.
+- The Windows WLAN AutoConfig service enabled.
+- Adapter and driver support for the wireless information you want to inspect.
 
-## License
+Some features and radio-band details may not be available with every adapter or driver.
 
-WiFi Security Scanner is proprietary software. All rights reserved.
+## Technical information
 
-Unauthorized copying, modification, redistribution or commercial use
-is prohibited without prior written permission from the copyright holder.
+WiFi Security Scanner is developed in the C programming language for Microsoft Windows. It uses native Windows technologies, including:
+
+- Win32 API for the desktop application interface.
+- Windows WLAN API for wireless network information.
+
+The application analyses information made available by Windows and the installed wireless adapter driver. It does not replace the adapter manufacturer's diagnostic tools or guarantee that every network property can be detected.
+
+## Support and issue reporting
+
+For questions, bug reports, or feature requests, use the project's GitHub repository:
+
+- [WiFi Security Scanner – GitHub repository](https://github.com/prodijo/WiFiSecurityScanner-Public)
+- [Report an issue](https://github.com/prodijo/WiFiSecurityScanner-Public/issues)
+- [View releases](https://github.com/prodijo/WiFiSecurityScanner-Public/releases)
+
+When reporting a problem, include the application version, Windows version, Wi-Fi adapter model, and a description of the issue. Do not include passwords or other sensitive network information.
+
+## License and copyright
+
+Copyright © 2026 Jorma Rodionoff. All rights reserved.
+
+WiFi Security Scanner is proprietary software. No permission is granted to copy, modify, redistribute, or use the software commercially without prior permission from the copyright holder.
+
