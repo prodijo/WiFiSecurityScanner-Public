@@ -35,30 +35,36 @@ Actual scan results and available radio-band information depend on the Wi-Fi ada
 
 ![HTML channel-width and overlap report](images/html-channel-width-overlap-report.png)
 
-## Installation
+## Downloads
 
 Download the version you want from the [GitHub Releases page](https://github.com/prodijo/WiFiSecurityScanner-Public/releases).
 
 ### Windows Installer (recommended)
 
-1. Download **WiFiSecurityScanner_Setup_6.0.0.exe** from the release assets.
+[Download WiFiSecurityScanner_Setup_6.0.0.exe](https://github.com/prodijo/WiFiSecurityScanner-Public/releases/download/v6.0.0/WiFiSecurityScanner_Setup_6.0.0.exe)
+
+### Portable version
+
+[Download WifiSecurityScanner_6.0.0.zip](https://github.com/prodijo/WiFiSecurityScanner-Public/releases/download/v6.0.0/WifiSecurityScanner_6.0.0.zip)
+
+## Installation
+
+### Windows Installer
+
+1. Download **WiFiSecurityScanner_Setup_6.0.0.exe** from the Downloads section above or from the GitHub release assets.
 2. Run the installer.
 3. Follow the setup instructions.
 4. Start **WiFi Security Scanner** from the Windows Start Menu.
 
 The installer is digitally signed with a Certum Code Signing certificate.
 
-[Download WiFiSecurityScanner_Setup_6.0.0.exe](https://github.com/prodijo/WiFiSecurityScanner-Public/releases/download/v6.0.0/WiFiSecurityScanner_Setup_6.0.0.exe)
-
 ### Portable version
 
-1. Download **WifiSecurityScanner_6.0.0.zip** from the release assets.
+1. Download **WifiSecurityScanner_6.0.0.zip** from the Downloads section above or from the GitHub release assets.
 2. Extract the ZIP archive to a folder of your choice.
 3. Run **WifiSecurityScanner.exe**.
 
 The portable version does not require installation.
-
-[Download WifiSecurityScanner_6.0.0.zip](https://github.com/prodijo/WiFiSecurityScanner-Public/releases/download/v6.0.0/WifiSecurityScanner_6.0.0.zip)
 
 ## System requirements
 
@@ -94,4 +100,3 @@ When reporting a problem, include the application version, Windows version, Wi-F
 Copyright © 2026 Jorma Rodionoff. All rights reserved.
 
 WiFi Security Scanner is proprietary software. No permission is granted to copy, modify, redistribute, or use the software commercially without prior permission from the copyright holder.
-
